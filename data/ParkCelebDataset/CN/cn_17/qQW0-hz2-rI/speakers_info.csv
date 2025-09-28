@@ -1,0 +1,5 @@
+﻿video_id,speakers,status,years_from_diagnosis,before_after_diagnosis,use as control,features
+qQW0-hz2-rI,SPEAKER_00,non-target,,,,
+,SPEAKER_01,non-target,,,,
+,SPEAKER_02,target,1,before,,
+,SPEAKER_03,non-target,,,,

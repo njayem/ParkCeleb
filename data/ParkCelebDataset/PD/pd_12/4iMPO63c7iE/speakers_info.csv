@@ -1,0 +1,14 @@
+﻿video_id,speakers,status,years_from_diagnosis,before_after_diagnosis,use as control,features
+4iMPO63c7iE,SPEAKER_00,non-target,,,yes,male
+,SPEAKER_01,non-target,,,yes,male
+,SPEAKER_02,non-target,,,no,no speech + laughs
+,SPEAKER_03,non-target,,,no,almost no speech
+,SPEAKER_04,target,23,after,,
+,SPEAKER_05,non-target,,,yes,male
+,SPEAKER_06,non-target,,,yes,male
+,SPEAKER_07,non-target,,,no,he's a speaker with Parkinson's.
+,SPEAKER_08,non-target,,,yes,male
+,SPEAKER_09,non-target,,,yes,female
+,SPEAKER_10,non-target,,,yes,male
+,SPEAKER_11,non-target,,,yes,male
+,SPEAKER_12,non-target,,,no,almost no speech

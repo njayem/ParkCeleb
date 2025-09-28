@@ -1,0 +1,10 @@
+﻿video_id,speakers,status,years_from_diagnosis,before_after_diagnosis,use as control,features
+saZOiyfw32Y,SPEAKER_00,non-target,,,,
+,SPEAKER_01,non-target,,,,
+,SPEAKER_02,non-target,,,,
+,SPEAKER_03,non-target,,,,
+,SPEAKER_04,non-target,,,,
+,SPEAKER_05,non-target,,,,
+,SPEAKER_06,target,0,same,yes,
+,SPEAKER_07,non-target,,,,
+,SPEAKER_08,non-target,,,,

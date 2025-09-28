@@ -1,0 +1,5 @@
+﻿video_id,speakers,status,years_from_diagnosis,before_after_diagnosis,use as control,features
+s_23Ea5gvfk,SPEAKER_00,non-target,,,yes,male
+,SPEAKER_01,target,0,same,,
+,SPEAKER_02,non-target,,,,
+,SPEAKER_03,non-target,,,no,too old speaker (male)

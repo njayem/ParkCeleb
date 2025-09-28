@@ -1,0 +1,5 @@
+﻿video_id,speakers,status,years_from_diagnosis,before_after_diagnosis,use as control,features
+QZpknXvuv5k,SPEAKER_00,target,10,after,,
+,SPEAKER_01,non-target,,,no,spaish speaking female
+,SPEAKER_02,non-target,,,yes,female
+,SPEAKER_03,non-target,,,no,music

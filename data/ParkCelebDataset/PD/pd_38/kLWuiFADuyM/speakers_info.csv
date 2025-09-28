@@ -1,0 +1,13 @@
+﻿video_id,speakers,status,years_from_diagnosis,before_after_diagnosis,use as control,features
+kLWuiFADuyM,SPEAKER_00,non-target,,,no,background noise/music
+,SPEAKER_01,non-target,,,no,background noise
+,SPEAKER_02,non-target,,,yes,background noise/music
+,SPEAKER_03,non-target,,,yes,male
+,SPEAKER_04,non-target,,,yes,male
+,SPEAKER_05,non-target,,,no,background noise/music
+,SPEAKER_06,non-target,,,no,background music
+,SPEAKER_07,non-target,,,no,background music
+,SPEAKER_08,non-target,,,no,background noise/music
+,SPEAKER_09,non-target,,,no,not audible
+,SPEAKER_10,non-target,,,no,background music
+,SPEAKER_11,target,10,before,,

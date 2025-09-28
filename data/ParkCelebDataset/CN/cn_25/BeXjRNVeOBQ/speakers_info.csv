@@ -1,0 +1,7 @@
+﻿video_id,speakers,status,years_from_diagnosis,before_after_diagnosis,use as control,features
+BeXjRNVeOBQ,SPEAKER_00,non-target,,,,
+,SPEAKER_01,non-target,,,,
+,SPEAKER_02,target,5,before,,
+,SPEAKER_03,non-target,,,,
+,SPEAKER_04,non-target,,,,
+,SPEAKER_05,non-target,,,,

@@ -1,0 +1,5 @@
+﻿video_id,speakers,status,years_from_diagnosis,before_after_diagnosis,use as control,features
+W7S3Fms8AkQ,SPEAKER_00,non-target,8,after,no,
+,SPEAKER_01,non-target,,,no,adv 
+,SPEAKER_02,non-target,,,no,non spontaneous speech
+,SPEAKER_03,target,,,,

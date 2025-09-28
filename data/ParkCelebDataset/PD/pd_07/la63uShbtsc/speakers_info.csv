@@ -1,0 +1,7 @@
+﻿video_id,speakers,status,years_from_diagnosis,before_after_diagnosis,use as control,features
+la63uShbtsc,SPEAKER_00,non-target,,,no,too short segments
+,SPEAKER_01,non-target,,,no,video excerpt
+,SPEAKER_02,target,19,after,,
+,SPEAKER_03,non-target,,,yes,male
+,SPEAKER_04,non-target,,,yes,male
+,SPEAKER_05,non-target,,,yes,male

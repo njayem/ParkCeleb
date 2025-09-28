@@ -1,0 +1,11 @@
+﻿video_id,speakers,status,years_from_diagnosis,before_after_diagnosis,use as control,features
+mVH7Y81byJA,SPEAKER_00,non-target,,,no,background music
+,SPEAKER_01,non-target,,,no,too short
+,SPEAKER_02,non-target,,,yes,male
+,SPEAKER_03,target,12,after,,
+,SPEAKER_04,non-target,,,yes,female
+,SPEAKER_05,non-target,,,yes,female
+,SPEAKER_06,non-target,,,yes,female
+,SPEAKER_07,non-target,,,no,
+,SPEAKER_08,non-target,,,no,
+,SPEAKER_09,non-target,,,no,

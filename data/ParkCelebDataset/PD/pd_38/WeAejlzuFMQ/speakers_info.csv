@@ -1,0 +1,7 @@
+﻿video_id,speakers,status,years_from_diagnosis,before_after_diagnosis,use as control,features
+WeAejlzuFMQ,SPEAKER_00,non-target,,,yes,male
+,SPEAKER_01,target,21,after,,
+,SPEAKER_02,non-target,,,yes,female
+,SPEAKER_03,non-target,,,no,music
+,SPEAKER_04,non-target,,,yes,male
+,SPEAKER_05,non-target,,,yes,male

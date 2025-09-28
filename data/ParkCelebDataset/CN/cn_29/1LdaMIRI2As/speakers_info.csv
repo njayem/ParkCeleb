@@ -1,0 +1,8 @@
+﻿video_id,speakers,status,years_from_diagnosis,before_after_diagnosis,use as control,features
+1LdaMIRI2As,SPEAKER_00,non-target,,,,
+,SPEAKER_01,non-target,,,,
+,SPEAKER_02,non-target,,,,
+,SPEAKER_03,target,1,before,,
+,SPEAKER_04,non-target,,,,
+,SPEAKER_05,non-target,,,,
+,SPEAKER_06,non-target,,,,

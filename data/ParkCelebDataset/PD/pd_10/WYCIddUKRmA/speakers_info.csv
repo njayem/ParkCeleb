@@ -1,0 +1,12 @@
+﻿video_id,speakers,status,years_from_diagnosis,before_after_diagnosis,use as control,features
+WYCIddUKRmA,SPEAKER_00,non-target,,,yes,male
+,SPEAKER_01,non-target,,,no,advertisment
+,SPEAKER_02,non-target,,,no,female (probably has some neurological disorder as well)
+,SPEAKER_03,non-target,,,yes,male
+,SPEAKER_04,non-target,,,yes,male
+,SPEAKER_05,target,1,before,,
+,SPEAKER_06,non-target,,,yes,female 
+,SPEAKER_07,non-target,,,yes,female 
+,SPEAKER_08,non-target,,,yes,male
+,SPEAKER_09,non-target,,,yes,male
+,SPEAKER_10,non-target,,,yes,female 

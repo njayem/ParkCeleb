@@ -1,0 +1,9 @@
+﻿video_id,speakers,status,years_from_diagnosis,before_after_diagnosis,use as control,features
+1_pYUh70pXs,SPEAKER_00,non-target,,,yes,male
+,SPEAKER_01,target,20,after,,
+,SPEAKER_02,non-target,,,yes,male
+,SPEAKER_03,non-target,,,yes,male
+,SPEAKER_04,non-target,,,yes,female
+,SPEAKER_05,non-target,,,yes,female
+,SPEAKER_06,non-target,,,no,advertisment
+,SPEAKER_07,non-target,,,yes,female

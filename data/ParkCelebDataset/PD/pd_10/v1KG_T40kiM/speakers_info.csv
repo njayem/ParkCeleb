@@ -1,0 +1,3 @@
+﻿video_id,speakers,status,years_from_diagnosis,before_after_diagnosis,use as control,features
+v1KG_T40kiM,SPEAKER_00,target,31,before,,
+,SPEAKER_01,non-target,,,no,noise

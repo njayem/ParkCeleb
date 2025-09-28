@@ -1,0 +1,3 @@
+﻿video_id,speakers,status,years_from_diagnosis,before_after_diagnosis,use as control,features
+da10ANDsy6s,SPEAKER_00,target,6,before,,
+,SPEAKER_01,non-target,,,,

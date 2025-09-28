@@ -1,0 +1,5 @@
+﻿video_id,speakers,status,years_from_diagnosis,before_after_diagnosis,use as control,features
+r3fFb-ARG2E,SPEAKER_00,non-target,,,no,too short
+,SPEAKER_01,target,4,before,,
+,SPEAKER_02,non-target,,,no,Richard lewis in previous intervieww
+,SPEAKER_03,non-target,,,yes,male

@@ -1,0 +1,6 @@
+﻿video_id,speakers,status,years_from_diagnosis,before_after_diagnosis,use as control,features
+wvM5U5G8WnI,SPEAKER_00,target,7,after,,
+,SPEAKER_01,non-target,,,no,too short (male)
+,SPEAKER_02,non-target,,,no,too noisy (male)
+,SPEAKER_03,non-target,,,yes,male
+,SPEAKER_04,non-target,,,,

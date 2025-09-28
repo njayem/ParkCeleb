@@ -1,0 +1,5 @@
+﻿video_id,speakers,status,years_from_diagnosis,before_after_diagnosis,use as control,features
+o6sOnScf6oE,SPEAKER_00,non-target,,,yes,female
+,SPEAKER_01,non-target,,,yes,male
+,SPEAKER_02,non-target,,,no,maybe he has some other disorder
+,SPEAKER_03,target,7,after,,

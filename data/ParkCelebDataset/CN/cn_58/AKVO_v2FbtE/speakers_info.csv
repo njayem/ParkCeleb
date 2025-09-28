@@ -1,0 +1,6 @@
+﻿video_id,speakers,status,years_from_diagnosis,before_after_diagnosis,use as control,features
+AKVO_v2FbtE,SPEAKER_00,target,26,after,,
+,SPEAKER_01,non-target,,,,
+,SPEAKER_02,non-target,,,,
+,SPEAKER_03,non-target,,,,
+,SPEAKER_04,non-target,,,,

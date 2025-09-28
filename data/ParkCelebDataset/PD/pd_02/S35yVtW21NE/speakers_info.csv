@@ -1,0 +1,9 @@
+﻿video_id,speakers,status,years_from_diagnosis,before_after_diagnosis,use as control,features
+S35yVtW21NE,SPEAKER_00,non-target,,,no,too short
+,SPEAKER_01,target,15,after,,
+,SPEAKER_02,non-target,,,no,music background
+,SPEAKER_03,non-target,,,no,too short
+,SPEAKER_04,non-target,,,yes,male
+,SPEAKER_05,non-target,,,no,advertisment/movie
+,SPEAKER_06,non-target,,,no,too short
+,SPEAKER_07,non-target,,,no,music background

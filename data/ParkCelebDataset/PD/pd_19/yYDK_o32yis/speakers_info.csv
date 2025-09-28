@@ -1,0 +1,4 @@
+﻿video_id,speakers,status,years_from_diagnosis,before_after_diagnosis,use as control,features
+yYDK_o32yis,SPEAKER_00,target,13,after,,very noisy
+,SPEAKER_01,non-target,,,no,very noisy
+,SPEAKER_02,non-target,,,no,very noisy

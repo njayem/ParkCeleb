@@ -1,0 +1,5 @@
+﻿video_id,speakers,status,years_from_diagnosis,before_after_diagnosis,use as control,features
+aF6ifK5tlHg,SPEAKER_00,target,3,after,,
+,SPEAKER_01,non-target,,,yes,male
+,SPEAKER_02,non-target,,,yes,male
+,SPEAKER_03,non-target,,,no,too short chunckes

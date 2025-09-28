@@ -1,0 +1,5 @@
+﻿video_id,speakers,status,years_from_diagnosis,before_after_diagnosis,use as control,features
+eXIHKT_dWx0,SPEAKER_00,non-target,,,yes,male
+,SPEAKER_01,target,0,same,,
+,SPEAKER_02,non-target,,,no,non english speaking subject
+,SPEAKER_03,non-target,,,no,non english speaking subject

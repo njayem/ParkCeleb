@@ -1,0 +1,3 @@
+﻿video_id,speakers,status,years_from_diagnosis,before_after_diagnosis,use as control,features
+QdJEtqVQWBk,SPEAKER_00,non-target,,,no,too much background noise
+,SPEAKER_01,target,35,after,,

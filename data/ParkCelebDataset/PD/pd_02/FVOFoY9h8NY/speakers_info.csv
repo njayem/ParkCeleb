@@ -1,0 +1,6 @@
+﻿video_id,speakers,status,years_from_diagnosis,before_after_diagnosis,use as control,features
+FVOFoY9h8NY,SPEAKER_00,non-target,,,no,too short (female)
+,SPEAKER_01,target,10,after,,
+,SPEAKER_02,non-target,,,no,music
+,SPEAKER_03,non-target,,,yes,male
+,SPEAKER_04,non-target,,,no,too short + mix of voices

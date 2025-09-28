@@ -1,0 +1,5 @@
+﻿video_id,speakers,status,years_from_diagnosis,before_after_diagnosis,use as control,features
+b1UwNxf2yY4,SPEAKER_00,non-target,,,no,too short
+,SPEAKER_01,target,7,after,,
+,SPEAKER_02,non-target,,,yes,female
+,SPEAKER_03,non-target,,,no,laughs

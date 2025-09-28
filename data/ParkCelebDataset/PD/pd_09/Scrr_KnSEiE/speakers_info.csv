@@ -1,0 +1,5 @@
+﻿video_id,speakers,status,years_from_diagnosis,before_after_diagnosis,use as control,features
+Scrr_KnSEiE,SPEAKER_00,non-target,,,no,noise
+,SPEAKER_01,non-target,,,no,music
+,SPEAKER_02,target,11,after,,
+,SPEAKER_03,non-target,,,yes,male

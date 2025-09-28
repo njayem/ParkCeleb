@@ -1,0 +1,5 @@
+﻿video_id,speakers,status,years_from_diagnosis,before_after_diagnosis,use as control,features
+nH-w1TSYBx4,SPEAKER_00,non-target,,,yes,female
+,SPEAKER_01,non-target,,,yes,female
+,SPEAKER_02,non-target,,,yes,male
+,SPEAKER_03,target,5,before,,

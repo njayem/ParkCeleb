@@ -1,0 +1,4 @@
+﻿video_id,speakers,status,years_from_diagnosis,before_after_diagnosis,use as control,features
+ahljoaA_u44,SPEAKER_00,non-target,,,yes,male
+,SPEAKER_01,non-target,,,no,music
+,SPEAKER_02,target,36,after,,

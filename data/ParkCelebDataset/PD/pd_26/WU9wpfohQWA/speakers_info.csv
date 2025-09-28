@@ -1,0 +1,4 @@
+﻿video_id,speakers,status,years_from_diagnosis,before_after_diagnosis,use as control,features
+WU9wpfohQWA,SPEAKER_00,target,30,after,,
+,SPEAKER_01non-target,non-target,,,no,poor quality + mix of voices
+,SPEAKER_02,non-target,,,yes,male

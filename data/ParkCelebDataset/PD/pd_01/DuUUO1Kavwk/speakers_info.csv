@@ -1,0 +1,10 @@
+﻿video_id,speakers,status,years_from_diagnosis,before_after_diagnosis,use as control,features
+DuUUO1Kavwk,SPEAKER_00,non-target,,,no,
+,SPEAKER_01,non-target,,,yes,male
+,SPEAKER_02,non-target,,,no,too few segments
+,SPEAKER_03,target,2,before,,
+,SPEAKER_04,non-target,,,no,too few segments
+,SPEAKER_05,non-target,,,no,too few segments
+,SPEAKER_06,non-target,,,no,too few segments
+,SPEAKER_07,non-target,,,no,too few segments
+,SPEAKER_08,non-target,,,no,too few segments

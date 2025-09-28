@@ -1,0 +1,9 @@
+﻿video_id,speakers,status,years_from_diagnosis,before_after_diagnosis,use as control,features
+FcEZtMGbq8w,SPEAKER_00,non-target,,,no,music
+,SPEAKER_01,non-target,,,yes,male
+,SPEAKER_02,non-target,,,no,music
+,SPEAKER_03,target,1,before,,
+,SPEAKER_04,non-target,,,no,music
+,SPEAKER_05,non-target,,,,music
+,SPEAKER_06,non-target,,,,music
+,SPEAKER_07,non-target,,,,music

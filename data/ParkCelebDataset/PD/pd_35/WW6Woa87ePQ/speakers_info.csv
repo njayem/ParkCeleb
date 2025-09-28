@@ -1,0 +1,8 @@
+﻿video_id,speakers,status,years_from_diagnosis,before_after_diagnosis,use as control,features
+WW6Woa87ePQ,SPEAKER_00,non-target,,,yes,male
+,SPEAKER_01,non-target,,,no,
+,SPEAKER_02,non-target,,,no,
+,SPEAKER_03,non-target,,,no,movie excerpt
+,SPEAKER_04,target,3,after,,
+,SPEAKER_05,non-target,,,yes,male (Ben Affleck)
+,SPEAKER_06,non-target,,,no,
