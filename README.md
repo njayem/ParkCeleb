@@ -4,8 +4,8 @@
 
 | Resource             | Purpose                | Link |
 |----------------------|------------------------|------|
-| 📂 GitHub Repository | Scripts                | [PARKCELEB on GitHub](https://github.com/njayem/PARKCELEB) |
-| 📊 Dataset Metadata  | Zenodo                 | [Zenodo Record 13954768](https://zenodo.org/records/13954768) |
+| 📂 GitHub Repository | Scripts                | [Original PARKCELEB Repo](https://github.com/njayem/PARKCELEB) |
+| 📊 Dataset Metadata  | Zenodo                 | [Zenodo Metadata](https://zenodo.org/records/13954768) |
 | 📄 Nature Paper      | Methodology & Results  | [Nature Article](https://www.nature.com/articles/s41531-024-00817-9) |
 | 💻 Compute Canada Setup      | To Download the Dataset & Run Experiments  | Coming soon! |
 
