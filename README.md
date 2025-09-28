@@ -127,6 +127,3 @@ The script reads metadata files from each speaker's folder in the Zenodo dataset
 - ✅ The script uses a **positional argument**, not a named parameter
 - ✅ Don't use `--root_dir`, just provide the path directly after the script name
 - ✅ **Expected execution time:** ~2 hours 12 minutes (2904.30s user 779.11s system 46% cpu 2:12:05.56 total)
-
-ls -la /Users/njayem/Desktop/PARKCELEB/data/ParkCelebDataset
-```
