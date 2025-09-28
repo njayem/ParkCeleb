@@ -1,5 +1,13 @@
 # PARKCELEB Dataset Replication Instructions
 
+## 📚 Resources
+
+| Resource             | Purpose                | Link |
+|----------------------|------------------------|------|
+| 📂 GitHub Repository | Scripts                | [PARKCELEB on GitHub](https://github.com/njayem/PARKCELEB) |
+| 📊 Dataset Metadata  | Zenodo                 | [Zenodo Record 13954768](https://zenodo.org/records/13954768) |
+| 📄 Nature Paper      | Methodology & Results  | [Nature Article](https://www.nature.com/articles/s41531-024-00817-9) |
+
 ## ⚙️ Prerequisites: Get the Code and Data
  ### ⓵ Clone from GitHub
 ```
@@ -111,7 +119,6 @@ echo "Download completed at: $(date)"
   `$HOME/PARKCELEB/data/ParkCelebDataset`  
   (contains PD and CN folders with metadata files)
 
-
 ## ❗ What the script does
 The script reads metadata files from each speaker's folder in the Zenodo dataset and downloads corresponding YouTube videos as audio files in WAV format.
 
@@ -120,26 +127,5 @@ The script reads metadata files from each speaker's folder in the Zenodo dataset
 - ✅ Don't use `--root_dir`, just provide the path directly after the script name
 - ✅ **Expected execution time:** ~2 hours 12 minutes (2904.30s user 779.11s system 46% cpu 2:12:05.56 total)
 
-## ⚠️ Troubleshooting Section
-
-### 🟡 If you get import errors:
-#### 🔸 Check what's missing
-```
-python -c "import sys; print('Python path:', sys.path)"
-```
-
-#### Test specific imports one by one
-```
-python -c "import [package_name]"
-```
-
-### 🟡 If download fails:
-#### 🔸 Check if script exists
-```
-ls -la download/download_audios.py
-```
-
-#### Check if data path exists  
-```
 ls -la /Users/njayem/Desktop/PARKCELEB/data/ParkCelebDataset
 ```
