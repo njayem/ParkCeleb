@@ -122,7 +122,7 @@ The script reads metadata files from each speaker's folder in the Zenodo dataset
 
 ## ⚠️ Troubleshooting Section
 
-### If you get import errors:
+### 🟡 If you get import errors:
 #### Check what's missing
 ```
 python -c "import sys; print('Python path:', sys.path)"
@@ -133,7 +133,7 @@ python -c "import sys; print('Python path:', sys.path)"
 python -c "import [package_name]"
 ```
 
-### If download fails:
+### 🟡 If download fails:
 #### Check if script exists
 ```
 ls -la download/download_audios.py
