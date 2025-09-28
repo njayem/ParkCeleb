@@ -46,7 +46,7 @@ cd PARKCELEB
 ```
 
 ## 1️⃣ Create and activate conda environment 
-### Create environment with Python 3.10 (3.9 is deprecated)
+### Create environment with Python 3.10
 ```
 conda create -n parkceleb-env python=3.10 pip setuptools wheel -y
 conda activate parkceleb-env
