@@ -7,7 +7,7 @@
 | 📂 GitHub Repository | Scripts                | [Original PARKCELEB Repo](https://github.com/njayem/PARKCELEB) |
 | 📊 Dataset Metadata  | Zenodo                 | [Zenodo Metadata](https://zenodo.org/records/13954768) |
 | 📄 Nature Paper      | Methodology & Results  | [Nature Article](https://www.nature.com/articles/s41531-024-00817-9) |
-| 💻 Compute Canada Setup      | To Download the Dataset & Run Experiments  | Coming soon! |
+| 💻 Compute Canada Setup      | Downloading the Dataset & Running Experiments  | Coming soon! |
 
 ## ⚙️ Prerequisites: Get the Code and Data
  ### ⓵ Clone from GitHub
