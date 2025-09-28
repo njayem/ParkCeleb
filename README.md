@@ -1,4 +1,4 @@
-# PARKCELEB Dataset Replication Instructions
+# PARKCELEB Dataset (Replication Instructions)
 
 ## 📚 Resources
 
@@ -7,6 +7,7 @@
 | 📂 GitHub Repository | Scripts                | [PARKCELEB on GitHub](https://github.com/njayem/PARKCELEB) |
 | 📊 Dataset Metadata  | Zenodo                 | [Zenodo Record 13954768](https://zenodo.org/records/13954768) |
 | 📄 Nature Paper      | Methodology & Results  | [Nature Article](https://www.nature.com/articles/s41531-024-00817-9) |
+| 💻 Compute Canada Setup      | To Run Experiments  | [...) |
 
 ## ⚙️ Prerequisites: Get the Code and Data
  ### ⓵ Clone from GitHub
